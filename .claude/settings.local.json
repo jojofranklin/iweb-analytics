@@ -7,7 +7,24 @@
       "Bash(cp:*)",
       "Bash(npm install:*)",
       "Bash(npx shadcn@latest init --defaults)",
-      "Bash(nvm use:*)"
+      "Bash(nvm use:*)",
+      "Bash(ls:*)",
+      "Bash(npm run:*)",
+      "Read(//Users/jojofranklin/.nvm/versions/node/**)",
+      "Bash(brew list:*)",
+      "WebFetch(domain:ui.shadcn.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(grep:*)",
+      "Bash(sed -i '' 's/text-\\\\[16px\\\\] font-bold text-muted-foreground whitespace-nowrap flex-1 tracking-\\\\[0\\\\.09em\\\\] uppercase/text-[12px] font-bold text-muted-foreground whitespace-nowrap flex-1 tracking-[0.09em] uppercase/g' components/sidebar.tsx)",
+      "Bash(sed -i '' 's/text-\\\\[16px\\\\] font-semibold text-primary-foreground/text-[11px] font-semibold text-primary-foreground/g' components/sidebar.tsx)",
+      "Bash(sed -i '' 's/`text-\\\\[16px\\\\] pr-\\\\[14px\\\\]/`text-[14px] pr-[14px]/g' components/zone-dashboards.tsx)",
+      "Bash(sed -i '' 's/`text-\\\\[16px\\\\] pr-\\\\[14px\\\\]/`text-[14px] pr-[14px]/g' app/dashboards/attrition/attrition-content.tsx)",
+      "Bash(sed -i '' 's/text-\\\\[16px\\\\] text-muted-foreground mb-\\\\[18px\\\\]/text-[14px] text-muted-foreground mb-[18px]/g' components/zone-explore.tsx)",
+      "Bash(gh auth:*)",
+      "Bash(gh repo:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m ':*)"
     ]
   }
 }
